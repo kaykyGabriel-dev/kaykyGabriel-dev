@@ -1,16 +1,14 @@
-## Hi there 👋
+Hello, I'm Kayky 👋
+I'm a Java student currently diving deep into Object-Oriented Programming. I'm excited to turn my learning into real-world projects and grow as a developer.
 
-<!--
-**kaykyGabriel-dev/kaykyGabriel-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 What I'm working on
+- Studying Java fundamentals and OOP concepts
+- Solving coding exercises and challenges
+- Preparing to build my first complete Java projects
 
-Here are some ideas to get you started:
+🛠️ Tools I use
+- IDE: Eclipse
+- Language: Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 How to reach me
+Email: kaykygabrieldev@gmail.com
